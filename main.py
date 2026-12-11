@@ -108,8 +108,8 @@ def solve():
                         ans[i] = d
                     rem -= 1
                     if rem == 0:
-                        # Every target asked from this source is settled;
-                        # no remaining heap entry can improve any answer.
+                        # Every target asked from this source is settled,
+                        # so no remaining heap entry can improve an answer.
                         break
                 nd_base = d
                 for k in range(head[u], head[u + 1]):
